@@ -1,0 +1,171 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gülşah Yaman | Software & CRM Solutions</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --accent: #0284c7;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 40px;
+        }
+
+            header h1 {
+                font-size: 2.2rem;
+                letter-spacing: -0.5px;
+                margin-bottom: 10px;
+            }
+
+            header p {
+                color: var(--text-muted);
+                font-size: 1.1rem;
+            }
+
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 28px;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--accent);
+        }
+
+        ul {
+            padding-left: 20px;
+            color: var(--text-muted);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 12px;
+        }
+
+        .contact-item strong {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+            a:hover {
+                text-decoration: underline;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DynaWorks</h1>
+            <p>Enterprise CRM Tools, Dynamics 365 Utilities & Desktop Software Solutions</p>
+        </header>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                We develop reliable, lightweight desktop applications and productivity tools tailored for
+                Microsoft Dynamics 365, Dataverse, and enterprise software ecosystems. Our focus is on
+                streamlining integration workflows, diagnostics, and day-to-day administrative tasks for
+                developers and IT professionals.
+            </p>
+        </section>
+
+        <section id="solutions">
+            <h2>What We Build</h2>
+            <ul>
+                <li><strong>Dynamics 365 & Dataverse Utilities:</strong> Productivity apps and helper tools for CRM environments.</li>
+                <li><strong>Integration & Sync Clients:</strong> Desktop tools designed to simplify ERP and API workflows.</li>
+                <li><strong>Windows Applications:</strong> Native software distributed securely via the Microsoft Store.</li>
+            </ul>
+        </section>
+
+        <section id="privacy">
+            <h2>Privacy Policy</h2>
+            <p>
+                We respect user privacy. Our desktop applications distributed through the Microsoft Store
+                operate locally on the user's device and do not collect, store, or transmit personal data
+                to external servers unless explicitly required for user-initiated API integrations configured
+                directly by the user.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact & Business Information</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <strong>Legal Entity</strong>
+                    <span>Gülşah Yaman</span>
+                </div>
+                <div class="contact-item">
+                    <strong>Email</strong>
+                    <a href="mailto:burakyaman@dynaworks.com.tr">burakyaman@dynaworks.com.tr</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Address</strong>
+                    <span>Nuripaşa Mah. Bekir Subaşı Sk. No:22 D:2, Zeytinburnu, İstanbul 34025, Türkiye</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 DynaWorks. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
